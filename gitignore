@@ -1,0 +1,27 @@
+# PRIMESHIELD SOLUTIONS LIMITED - .gitignore
+# Keep all production files in git (HTML, CSS, JS, images, config)
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env (if added later)
+.env
+.env.local
+
+# Build / cache (not used currently but reserved)
+.node_modules/
+.cache/
+.vercel/
+
+# Keep everything else (this repo is meant to deploy directly to Vercel)
+!*
